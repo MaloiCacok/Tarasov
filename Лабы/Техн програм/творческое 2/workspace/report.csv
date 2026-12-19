@@ -1,0 +1,5 @@
+﻿name,relative_path,size_bytes,modified
+log.txt,log.txt,37,2026-12-05T19:01:20
+notes.txt,notes.txt,84,2026-12-05T19:01:20
+sample.bin,sample.bin,5,2026-12-05T19:01:20
+task.txt,nested\task.txt,506,2026-12-19T13:03:01

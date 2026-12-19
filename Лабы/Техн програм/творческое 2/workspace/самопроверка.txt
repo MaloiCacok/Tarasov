@@ -1,0 +1,20 @@
+﻿Фильтр *.txt: log.txt, notes.txt, task.txt
+
+Повреждённый архив отклонён: Контрольная сумма SHA-256 не совпадает. Файл в inbox отсутствует.
+
+team_A__team_B__notes.zip → team_B: SHA-256 совпадает (d2bc5eb722d041779bee8ea7f2e268af16fe51a89d89ef8f9946c03243d99777)
+
+team_B__team_A__sample.zip → team_A: SHA-256 совпадает (103597c5abb6113da596c18e9d1da69364eafe00a2bfaa8b12e53c44bd6b0429)
+
+Повторный приём отклонён: существующий файл защищён режимом xb.
+
+test_01_scan_pattern (test_selfcheck.FileExchangeChecks.test_01_scan_pattern) ... ok
+test_02_sha256 (test_selfcheck.FileExchangeChecks.test_02_sha256) ... ok
+test_03_exchange (test_selfcheck.FileExchangeChecks.test_03_exchange) ... ok
+test_04_corrupted_file_is_rejected (test_selfcheck.FileExchangeChecks.test_04_corrupted_file_is_rejected) ... ok
+test_05_csv_report (test_selfcheck.FileExchangeChecks.test_05_csv_report) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.037s
+
+OK
